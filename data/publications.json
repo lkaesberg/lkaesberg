@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-30",
   "stats": {
     "papers": 11,
-    "citations": 200,
+    "citations": 209,
     "hIndex": 6,
-    "i10Index": 4
+    "i10Index": 5
   },
   "publications": [
     {
@@ -12,7 +12,7 @@
       "authors": "Jonas Becker, Lars Benedikt Kaesberg, Andreas Stephan, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "Findings of the Association for Computational Linguistics: EACL 2026",
       "year": 2026,
-      "citations": 33,
+      "citations": 34,
       "url": "https://aclanthology.org/2026.findings-eacl.268/",
       "type": "conference"
     },
@@ -21,7 +21,7 @@
       "authors": "F. Wunderlich, Lars Benedikt Kaesberg, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "",
       "year": 2026,
-      "citations": 9,
+      "citations": 10,
       "url": "https://www.semanticscholar.org/paper/8270cce88d00af08c5d448ccdbe1b12d83f152ba",
       "type": "preprint"
     },
@@ -66,7 +66,7 @@
       "authors": "Lars Benedikt Kaesberg, Jonas Becker, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
       "year": 2025,
-      "citations": 105,
+      "citations": 110,
       "url": "https://aclanthology.org/2025.findings-acl.606/",
       "type": "conference"
     },
@@ -75,7 +75,7 @@
       "authors": "Jonas Becker*, Lars Benedikt Kaesberg*, Niklas Bauer, Jan Philip Wahle, Terry Ruas, Bela Gipp (*equal contribution)",
       "venue": "EMNLP 2025 (Demo)",
       "year": 2025,
-      "citations": 27,
+      "citations": 28,
       "url": "https://aclanthology.org/2025.emnlp-demos.29/",
       "type": "conference"
     },
@@ -84,7 +84,7 @@
       "authors": "Lars Benedikt Kaesberg, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "EMNLP 2025 (Main)",
       "year": 2025,
-      "citations": 8,
+      "citations": 9,
       "url": "https://aclanthology.org/2025.emnlp-main.526/",
       "type": "conference"
     },
