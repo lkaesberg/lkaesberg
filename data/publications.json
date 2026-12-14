@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-14",
   "stats": {
     "papers": 11,
-    "citations": 218,
+    "citations": 222,
     "hIndex": 6,
     "i10Index": 5
   },
@@ -21,7 +21,7 @@
       "authors": "F. Wunderlich, Lars Benedikt Kaesberg, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "",
       "year": 2026,
-      "citations": 11,
+      "citations": 12,
       "url": "https://www.semanticscholar.org/paper/8270cce88d00af08c5d448ccdbe1b12d83f152ba",
       "type": "preprint"
     },
@@ -66,7 +66,7 @@
       "authors": "Lars Benedikt Kaesberg, Jonas Becker, Jan Philip Wahle, Terry Ruas, Bela Gipp",
       "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
       "year": 2025,
-      "citations": 114,
+      "citations": 117,
       "url": "https://aclanthology.org/2025.findings-acl.606/",
       "type": "conference"
     },
